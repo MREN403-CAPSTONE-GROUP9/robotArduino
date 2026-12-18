@@ -1,0 +1,29 @@
+# ROS packages are installed with apt by setup.sh.
+# ros: ros-lyrical-demo-nodes-cpp
+# ros: ros-lyrical-rqt
+# ros: ros-lyrical-camera-ros
+
+# Python packages are installed into .venv with pip.
+# Add project Python dependencies below as standard pip requirements.
+MatPlotLib
+PyQtGraph
+cv_bridge
+opencv-python
+em
+lark
+pyyaml
+typing_extensions
+empy
+lark
+PyYAML
+PyQt5>=5.15.0
+PySide6
+setuptools>=58.0.0
+pyyaml>=5.4
+empy>=3.3.4
+catkin-pkg>=0.4.24
+rospkg>=1.4.0
+pydot
+pydantic
+argcomplete
+psutil
