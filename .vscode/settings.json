@@ -1,0 +1,17 @@
+{
+    "idf.currentSetup": "/home/lbalog/.espressif/v6.1.1/esp-idf",
+    "idf.openOcdConfigs": [
+        "board/esp32h2-builtin.cfg"
+    ],
+    "idf.customExtraVars": {
+        "OPENOCD_SCRIPTS": "/home/lbalog/.espressif/tools/openocd-esp32/v0.12.0-esp32-20230921/openocd-esp32/share/openocd/scripts",
+        "ESP_ROM_ELF_DIR": "/home/lbalog/.espressif/tools/esp-rom-elfs/20230320/"
+    },
+    "clangd.path": "/home/lbalog/.espressif/tools/esp-clangd/esp-21.1.3_20260408/esp-clangd/bin/clangd",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=/home/lbalog/robotArduino/build"
+    ],
+    "cmake.sourceDirectory": "/home/lbalog/robotArduino/multithread_publisher"
+}
